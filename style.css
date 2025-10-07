@@ -1,0 +1,305 @@
+ body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f9f6;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(90deg, #1a1a40, #4a00e0, #00d4ff);
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  position: relative;
+  transition: all 0.4s ease-in-out;
+}
+
+/* gradient glow on hover */
+nav a:hover {
+  background: linear-gradient(90deg, #ff00cc, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px rgba(0, 212, 255, 0.7), 0 0 25px rgba(255, 0, 204, 0.6);
+  transform: scale(1.15);
+}
+
+
+    /* Hero */
+    
+ /* Hero Section with Sliding Background */
+.hero {
+  position: relative;
+  height: 100vh; /* Full screen height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  animation: slideShow 15s infinite;
+}
+
+/* Overlay Content */
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.55); /* Dark overlay for text readability */
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 750px;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ffd369; /* Warm highlight color */
+}
+
+.hero-overlay p {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.hero-overlay .btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff6b6b, #ffcc70);
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 35px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.hero-overlay .btn:hover {
+  background: linear-gradient(135deg, #ffcc70, #ff6b6b);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* Background Slider */
+@keyframes slideShow {
+  0% {
+    background-image: url("image4..jpg");
+  }
+  33% {
+    background-image: url("istockphoto-2161309286-1024x1024.jpg");
+  }
+  66% {
+    background-image: url("istockphoto-2161309286-1024x1024.jpg");
+  }
+  100% {
+    background-image: url("premium_photo-1681880796517-ea465e9a2887.avif");
+  }
+}
+
+/* About Section */
+
+.about {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f8f9fa, #e6f4ea); /* soft gradient */
+}
+
+.about-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 320px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+}
+
+.about-text {
+  flex: 1;
+  min-width: 320px;
+}
+
+.about-text h2 {
+  font-size: 2.6rem;
+  margin-bottom: 20px;
+  color: #2c6e49;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Learn More Button */
+
+.about-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #2c6e49, #4caf50);
+  color: #fff;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.about-btn:hover {
+  background: linear-gradient(135deg, #4caf50, #2c6e49);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+/* Cards Section */
+   
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+  border-radius: 15px;
+
+  /* Animated radiant background */
+
+  background: linear-gradient(135deg, #f9f9ff, #f0f4ff, #ffe6f7, #e6fff9, #fff0fa);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  box-shadow: inset 0 0 50px rgba(0,0,0,0.05);
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: linear-gradient(145deg, #ffffff, #faf7ff, #fff0fa);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.6s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: linear-gradient(145deg, #ff00cc, #00d4ff, #7d2ae8);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25),
+              0 0 25px rgba(255,0,204,0.5),
+              0 0 40px rgba(0,212,255,0.4);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff00cc, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+ /* Footer */
+ 
+ footer {
+  background: #2c3e50;
+  color: #ecf0f1;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #f39c12;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+}
+
+.footer-section ul li a {
+  color: #ecf0f1;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #f39c12;
+}
+
+.footer-section p {
+  line-height: 1.6;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 5px 0;
+  text-decoration: none;
+  color: #ecf0f1;
+}
+
+.social-icons a:hover {
+  color: #f39c12;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+}
